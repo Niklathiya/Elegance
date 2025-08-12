@@ -1,0 +1,25 @@
+<section>
+  <div class="marquee-container">
+    <div class="marquee-content">
+      @for(item of marqueeTexts; track item) {
+        <span>{{item}}</span>
+      }
+      @for(item of marqueeTexts; track item) {
+        <span>{{item}}</span>
+      }
+    </div>
+  </div>
+
+  <header>
+    <a routerLink="/">
+        <img src="/logo.svg" alt="logo" />
+    </a>
+    <div>
+        <div></div>
+        <div class="header-button-container">
+            <button class="custom-small-button-light">Log in</button>
+            <button class="custom-small-button-light">Menu</button>
+        </div>
+    </div>
+  </header>
+</section>

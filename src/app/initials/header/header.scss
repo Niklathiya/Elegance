@@ -1,0 +1,57 @@
+@import "../../../styles.scss";
+
+.marquee-container {
+  width: 100%;
+  overflow: hidden;
+  background-color: $secondary-bg;
+  padding: 6px 0;
+
+  &:hover .marquee-content {
+    animation-play-state: paused;
+  }
+
+  .marquee-content {
+    max-height: 30px;
+    display: flex;
+    animation: scroll 15s linear infinite;
+    white-space: nowrap;
+    width: fit-content;
+
+    span {
+      color: $text-secondary;
+      font-weight: 600;
+      padding: 0 30px;
+      font-size: 14px;
+      text-transform: uppercase;
+    }
+  }
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0%);
+  }
+}
+
+header {
+  padding: 16px;
+  background-color: $primary-bg;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid black;
+
+  a{
+    img{
+        height: 28px;
+    }
+  }
+  .header-button-container{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+}

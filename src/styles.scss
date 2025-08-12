@@ -1,0 +1,27 @@
+// Global color variables
+$primary-bg: #ffffff;
+$secondary-bg: #000000;
+$secondary-color: #fec74f;
+$text-light: #ffffff;
+$text-dark: #000000;
+$text-secondary: #fec74f;
+
+body {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: "Wix Madefor Text", sans-serif;
+}
+
+.custom-small-button-light{
+    font-size: 13px;
+    background-color: $primary-bg;
+    color: $text-dark;
+    border: 1px solid $secondary-bg;
+    height: 32px;
+    border-radius: 16px;
+    font-weight: 600;
+    padding: 0px 30px;
+    text-transform: uppercase;
+    cursor: pointer;
+}

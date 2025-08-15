@@ -1,0 +1,34 @@
+@import "./../../../../../styles.scss";
+
+.banner {
+  background-image: url("./../../../../../../public/banner.jpg");
+  background-size: cover;
+  height: 850px;
+  background-attachment: fixed;
+
+  .banner-content {
+    padding: 50px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+    max-height: calc(850px - 100px);
+    h1 {
+      font-size: 90px;
+      font-weight: 700;
+      margin-bottom: 50px;
+      color: $text-dark;
+    }
+
+    h2 {
+      font-size: 20px;
+      font-weight: 400;
+      text-transform: capitalize;
+      margin-bottom: 20px;
+    }
+
+    .banner-card{
+      align-self: flex-end;
+    }
+  }
+}

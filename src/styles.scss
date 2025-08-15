@@ -12,16 +12,55 @@ body {
   box-sizing: border-box;
   font-family: "Wix Madefor Text", sans-serif;
 }
-
+h1,
+h2,
+h3,
+h4,
+h5,
+h6, p {
+  margin: 0px;
+}
+.custom-small-button {
+  font-size: 12px;
+  border: 1px solid $secondary-bg;
+  height: 32px;
+  border-radius: 16px;
+  font-weight: 600;
+  padding: 0px 30px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
 .custom-small-button-light{
-    font-size: 13px;
-    background-color: $primary-bg;
-    color: $text-dark;
-    border: 1px solid $secondary-bg;
-    height: 32px;
-    border-radius: 16px;
-    font-weight: 600;
-    padding: 0px 30px;
-    text-transform: uppercase;
-    cursor: pointer;
+  background-color: $primary-bg;
+  color: $text-dark;
+}
+.custom-small-button-dark{
+  background-color: $secondary-bg;
+  color: $text-secondary;
+}
+
+.custom-large-button {
+  font-size: 12px;
+  border: 1px solid $secondary-bg;
+  height: 38px;
+  border-radius: 100px;
+  font-weight: 600;
+  padding: 0px 30px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.custom-large-button-light{
+  background-color: $primary-bg;
+  color: $text-dark;
+}
+.custom-small-button-dark{
+  background-color: $secondary-bg;
+  color: $text-secondary;
+}
+
+h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: $text-dark;
+  text-transform: uppercase;
 }

@@ -1,0 +1,482 @@
+[
+  {
+    "title": "ECO RUNNER",
+    "sku": "001",
+    "originalPrice": 0.0,
+    "price": 145.0,
+    "favorite": false,
+    "quantity": 0,
+    "productInfo": "Eco-friendly running shoes crafted from recycled materials, offering lightweight comfort and responsive cushioning for daily runs.",
+    "tags": ["limited edition"],
+    "thumbnailImages": ["assets/001-t1.avif", "assets/001-t2.avif"],
+    "productImages": ["assets/001-p1.avif", "assets/001-p2.avif"],
+    "reviews": [
+      {
+        "username": "Ava Howard",
+        "date": "2025-08-01",
+        "stars": 4,
+        "verified": true,
+        "title": "Highly recommend",
+        "description": "Very comfortable shoes, perfect for my morning runs. Love the eco-friendly design.",
+        "helpful": 0,
+        "clientResponse": {
+          "date": "",
+          "response": ""
+        }
+      },
+      {
+        "username": "Liam Johnson",
+        "date": "2025-08-05",
+        "stars": 5,
+        "verified": true,
+        "title": "Best purchase this year",
+        "description": "Super lightweight and breathable. Definitely worth the price.",
+        "helpful": 0,
+        "clientResponse": {
+          "date": "",
+          "response": ""
+        }
+      }
+    ]
+  },
+  {
+    "title": "EARTH SAVER",
+    "sku": "002",
+    "originalPrice": 0.0,
+    "price": 160.0,
+    "favorite": false,
+    "quantity": 0,
+    "productInfo": "Sustainable performance shoes designed with biodegradable components and superior grip for eco-conscious athletes.",
+    "tags": ["limited edition"],
+    "thumbnailImages": ["assets/002-t1.avif", "assets/002-t2.avif"],
+    "productImages": ["assets/002-p1.avif", "assets/002-p2.avif"],
+    "reviews": [
+      {
+        "username": "Sophia Martinez",
+        "date": "2025-08-02",
+        "stars": 5,
+        "verified": true,
+        "title": "Great grip and comfort",
+        "description": "These shoes feel amazing during trail runs and have fantastic grip.",
+        "helpful": 0,
+        "clientResponse": {
+          "date": "",
+          "response": ""
+        }
+      },
+      {
+        "username": "Ethan Clark",
+        "date": "2025-08-06",
+        "stars": 4,
+        "verified": true,
+        "title": "Eco-friendly win",
+        "description": "Love the biodegradable design. Slightly stiff at first but broke in nicely.",
+        "helpful": 0,
+        "clientResponse": {
+          "date": "",
+          "response": ""
+        }
+      }
+    ]
+  },
+  {
+    "title": "SUSTAINABLE STRIDER",
+    "sku": "003",
+    "originalPrice": 0.0,
+    "price": 150.0,
+    "favorite": false,
+    "quantity": 0,
+    "productInfo": "Lightweight striding shoes made from plant-based fabrics, delivering exceptional breathability and durability.",
+    "tags": ["best seller", "limited edition"],
+    "thumbnailImages": ["assets/003-t1.avif", "assets/003-t2.avif"],
+    "productImages": ["assets/003-p1.avif", "assets/003-p2.avif"],
+    "reviews": [
+      {
+        "username": "Olivia Green",
+        "date": "2025-08-03",
+        "stars": 4,
+        "verified": true,
+        "title": "Very breathable",
+        "description": "Great for hot weather, my feet stay cool all day.",
+        "helpful": 0,
+        "clientResponse": {
+          "date": "",
+          "response": ""
+        }
+      },
+      {
+        "username": "Mason White",
+        "date": "2025-08-07",
+        "stars": 5,
+        "verified": true,
+        "title": "Solid build",
+        "description": "Comfortable and durable. Wore them for long walks without any issues.",
+        "helpful": 0,
+        "clientResponse": {
+          "date": "",
+          "response": ""
+        }
+      }
+    ]
+  },
+  {
+    "title": "GREEN EXPLORER",
+    "sku": "004",
+    "originalPrice": 0.0,
+    "price": 140.0,
+    "favorite": false,
+    "quantity": 0,
+    "productInfo": "Trail-ready shoes featuring recycled rubber soles and reinforced mesh for all-weather outdoor adventures.",
+    "tags": ["limited edition"],
+    "thumbnailImages": ["assets/004-t1.avif", "assets/004-t2.avif"],
+    "productImages": ["assets/004-p1.avif", "assets/004-p2.avif"],
+    "reviews": [
+      {
+        "username": "Emma Scott",
+        "date": "2025-08-04",
+        "stars": 5,
+        "verified": true,
+        "title": "Perfect for hiking",
+        "description": "Used them on a weekend hiking trip, and they performed perfectly in all weather.",
+        "helpful": 0,
+        "clientResponse": {
+          "date": "",
+          "response": ""
+        }
+      },
+      {
+        "username": "Noah Adams",
+        "date": "2025-08-08",
+        "stars": 4,
+        "verified": true,
+        "title": "Strong and sturdy",
+        "description": "A bit heavier than I expected, but very durable.",
+        "helpful": 0,
+        "clientResponse": {
+          "date": "",
+          "response": ""
+        }
+      }
+    ]
+  },
+  {
+    "title": "SPEED PRO",
+    "sku": "005",
+    "originalPrice": 0.0,
+    "price": 150.0,
+    "favorite": false,
+    "quantity": 0,
+    "productInfo": "High-performance racing shoes engineered for speed, with a carbon-infused sole for explosive energy return.",
+    "tags": ["performance series"],
+    "thumbnailImages": ["assets/005-t1.avif", "assets/005-t2.avif"],
+    "productImages": ["assets/005-p1.avif", "assets/005-p2.avif"],
+    "reviews": [
+      {
+        "username": "Lucas Evans",
+        "date": "2025-08-05",
+        "stars": 5,
+        "verified": true,
+        "title": "Super fast feel",
+        "description": "Light as a feather and great for my sprints.",
+        "helpful": 0,
+        "clientResponse": {
+          "date": "",
+          "response": ""
+        }
+      },
+      {
+        "username": "Mia Parker",
+        "date": "2025-08-09",
+        "stars": 4,
+        "verified": true,
+        "title": "Good for racing",
+        "description": "Love the design. Would like a bit more cushioning for longer races.",
+        "helpful": 0,
+        "clientResponse": {
+          "date": "",
+          "response": ""
+        }
+      }
+    ]
+  },
+  {
+    "title": "DISTANCE ELITE",
+    "sku": "006",
+    "originalPrice": 160.0,
+    "price": 140.0,
+    "favorite": false,
+    "quantity": 0,
+    "productInfo": "Marathon-grade shoes offering long-distance comfort, breathable mesh uppers, and impact-absorbing midsoles.",
+    "tags": ["sale", "performance series"],
+    "thumbnailImages": ["assets/006-t1.avif", "assets/006-t2.avif"],
+    "productImages": ["assets/006-p1.avif", "assets/006-p2.avif"],
+    "reviews": [
+      {
+        "username": "Isabella King",
+        "date": "2025-08-06",
+        "stars": 5,
+        "verified": true,
+        "title": "Perfect for marathons",
+        "description": "Ran my first marathon in these. Feet felt great the whole time.",
+        "helpful": 0,
+        "clientResponse": {
+          "date": "",
+          "response": ""
+        }
+      },
+      {
+        "username": "James Harris",
+        "date": "2025-08-10",
+        "stars": 4,
+        "verified": true,
+        "title": "Solid endurance shoe",
+        "description": "Cushioning is great, though a bit warm in hot weather.",
+        "helpful": 0,
+        "clientResponse": {
+          "date": "",
+          "response": ""
+        }
+      }
+    ]
+  },
+  {
+    "title": "MARATHON MASTER",
+    "sku": "007",
+    "originalPrice": 160.0,
+    "price": 140.0,
+    "favorite": false,
+    "quantity": 0,
+    "productInfo": "Engineered for endurance runners, these shoes provide stability, lightweight construction, and superior cushioning for miles of comfort.",
+    "tags": ["sale", "performance series"],
+    "thumbnailImages": ["assets/007-t1.avif", "assets/007-t2.avif"],
+    "productImages": ["assets/007-p1.avif", "assets/007-p2.avif"],
+    "reviews": [
+      {
+        "username": "Benjamin Lee",
+        "date": "2025-08-07",
+        "stars": 5,
+        "verified": true,
+        "title": "Great stability",
+        "description": "Very supportive for long runs. No knee pain afterwards.",
+        "helpful": 0,
+        "clientResponse": {
+          "date": "",
+          "response": ""
+        }
+      },
+      {
+        "username": "Charlotte Turner",
+        "date": "2025-08-11",
+        "stars": 4,
+        "verified": true,
+        "title": "Solid choice",
+        "description": "Lightweight but still gives me good support.",
+        "helpful": 0,
+        "clientResponse": {
+          "date": "",
+          "response": ""
+        }
+      }
+    ]
+  },
+  {
+    "title": "SPRINT CHAMP",
+    "sku": "008",
+    "originalPrice": 0.0,
+    "price": 180.0,
+    "favorite": false,
+    "quantity": 0,
+    "productInfo": "Ultra-light sprint shoes with a snug fit and responsive sole for explosive acceleration on track or road.",
+    "tags": ["best seller", "performance series"],
+    "thumbnailImages": ["assets/008-t1.avif", "assets/008-t2.avif"],
+    "productImages": ["assets/008-p1.avif", "assets/008-p2.avif"],
+    "reviews": [
+      {
+        "username": "Henry Wilson",
+        "date": "2025-08-08",
+        "stars": 5,
+        "verified": true,
+        "title": "Explosive start",
+        "description": "Best sprint shoes I’ve owned. My times improved instantly.",
+        "helpful": 0,
+        "clientResponse": {
+          "date": "",
+          "response": ""
+        }
+      },
+      {
+        "username": "Amelia Young",
+        "date": "2025-08-12",
+        "stars": 4,
+        "verified": true,
+        "title": "Light but snug",
+        "description": "Fits well but a little tight on the toes at first.",
+        "helpful": 0,
+        "clientResponse": {
+          "date": "",
+          "response": ""
+        }
+      }
+    ]
+  },
+  {
+    "title": "YOUNG ADVENTURER",
+    "sku": "009",
+    "originalPrice": 90.0,
+    "price": 72.0,
+    "favorite": false,
+    "quantity": 0,
+    "productInfo": "Durable and comfortable kids' shoes designed for active play and outdoor exploration.",
+    "tags": ["sale", "kids collection"],
+    "thumbnailImages": ["assets/009-t1.avif", "assets/009-t2.avif"],
+    "productImages": ["assets/009-p1.avif", "assets/009-p2.avif"],
+    "reviews": [
+      {
+        "username": "Olivia Carter",
+        "date": "2025-08-09",
+        "stars": 5,
+        "verified": true,
+        "title": "Perfect for my son",
+        "description": "My 8-year-old loves them, and they hold up well to rough play.",
+        "helpful": 0,
+        "clientResponse": {
+          "date": "",
+          "response": ""
+        }
+      },
+      {
+        "username": "Daniel Roberts",
+        "date": "2025-08-13",
+        "stars": 4,
+        "verified": true,
+        "title": "Good quality kids shoes",
+        "description": "Well made, though wish they had more color options.",
+        "helpful": 0,
+        "clientResponse": {
+          "date": "",
+          "response": ""
+        }
+      }
+    ]
+  },
+  {
+    "title": "ACTIVE YOUTH",
+    "sku": "010",
+    "originalPrice": 110.0,
+    "price": 88.0,
+    "favorite": false,
+    "quantity": 0,
+    "productInfo": "Sporty youth shoes with breathable mesh and cushioned soles for all-day comfort and activity.",
+    "tags": ["kids collection", "sale"],
+    "thumbnailImages": ["assets/010-t1.avif", "assets/010-t2.avif"],
+    "productImages": ["assets/010-p1.avif", "assets/010-p2.avif"],
+    "reviews": [
+      {
+        "username": "Ella Mitchell",
+        "date": "2025-08-10",
+        "stars": 5,
+        "verified": true,
+        "title": "Great for school",
+        "description": "My kid wears them every day to school, and they still look new.",
+        "helpful": 0,
+        "clientResponse": {
+          "date": "",
+          "response": ""
+        }
+      },
+      {
+        "username": "Jack Lewis",
+        "date": "2025-08-14",
+        "stars": 4,
+        "verified": true,
+        "title": "Nice and comfy",
+        "description": "Soft soles and breathable. Perfect for summer.",
+        "helpful": 0,
+        "clientResponse": {
+          "date": "",
+          "response": ""
+        }
+      }
+    ]
+  },
+  {
+    "title": "CLASSIC COMFORT",
+    "sku": "011",
+    "originalPrice": 90.0,
+    "price": 72.0,
+    "favorite": false,
+    "quantity": 0,
+    "productInfo": "Timeless casual shoes with a soft insole and versatile style for everyday wear.",
+    "tags": ["kids collection", "sale"],
+    "thumbnailImages": ["assets/011-t1.avif", "assets/011-t2.avif"],
+    "productImages": ["assets/011-p1.avif", "assets/011-p2.avif"],
+    "reviews": [
+      {
+        "username": "Grace Walker",
+        "date": "2025-08-11",
+        "stars": 5,
+        "verified": true,
+        "title": "So comfortable",
+        "description": "I wear them all day without any foot pain.",
+        "helpful": 0,
+        "clientResponse": {
+          "date": "",
+          "response": ""
+        }
+      },
+      {
+        "username": "William Hall",
+        "date": "2025-08-15",
+        "stars": 4,
+        "verified": true,
+        "title": "Stylish and comfy",
+        "description": "Look great with jeans. Slightly narrow fit though.",
+        "helpful": 0,
+        "clientResponse": {
+          "date": "",
+          "response": ""
+        }
+      }
+    ]
+  },
+  {
+    "title": "JUNIOR SPORT",
+    "sku": "012",
+    "originalPrice": 90.0,
+    "price": 72.0,
+    "favorite": false,
+    "quantity": 0,
+    "productInfo": "Lightweight and durable sports shoes for kids, designed with cushioned support and breathable mesh for active play.",
+    "tags": ["sale", "kids collection", "best seller"],
+    "thumbnailImages": ["assets/012-t1.avif", "assets/012-t2.avif"],
+    "productImages": ["assets/012-p1.avif", "assets/012-p2.avif"],
+    "reviews": [
+      {
+        "username": "Ava Howard",
+        "date": "2025-08-12",
+        "stars": 4,
+        "verified": true,
+        "title": "Highly recommend",
+        "description": "Very smooth shopping experience. Customer service was excellent.",
+        "helpful": 0,
+        "clientResponse": {
+          "date": "",
+          "response": ""
+        }
+      },
+      {
+        "username": "Michael Brown",
+        "date": "2025-08-15",
+        "stars": 5,
+        "verified": true,
+        "title": "Kids love them",
+        "description": "Perfect fit for my daughter. She says they’re super comfy.",
+        "helpful": 0,
+        "clientResponse": {
+          "date": "",
+          "response": ""
+        }
+      }
+    ]
+  }
+]

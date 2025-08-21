@@ -1,9 +1,10 @@
 import { Component } from '@angular/core';
 import { RouterLink } from '@angular/router';
+import { CustomButton } from '../../common/custom-button/custom-button';
 
 @Component({
   selector: 'app-header',
-  imports: [RouterLink],
+  imports: [RouterLink, CustomButton],
   templateUrl: './header.html',
   styleUrl: './header.scss',
 })

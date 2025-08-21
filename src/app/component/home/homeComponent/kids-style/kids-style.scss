@@ -1,0 +1,61 @@
+@import "./../../../../../styles.scss";
+
+.kids-banner {
+  background-image: url("./../../../../../../public/assets/kids-style-banner.avif");
+  background-size: cover;
+  height: 850px;
+  background-attachment: fixed;
+
+  .banner-content {
+    padding: 50px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+    max-height: calc(850px - 100px);
+    .banner-heading {
+      font-size: 90px;
+      font-weight: 700;
+      margin-bottom: 50px;
+      color: $text-dark;
+    }
+
+    h2 {
+      font-size: 20px;
+      font-weight: 400;
+      text-transform: capitalize;
+      margin-bottom: 20px;
+    }
+
+    .banner-card {
+      align-self: flex-end;
+    }
+  }
+
+  .marquee-container {
+    width: 100%;
+    overflow: hidden;
+    background-color: $secondary-bg;
+    padding: 6px 0;
+
+    &:hover .marquee-content {
+      animation-play-state: paused;
+    }
+
+    .marquee-content {
+      max-height: 30px;
+      display: flex;
+      animation: scroll 15s linear infinite;
+      white-space: nowrap;
+      width: fit-content;
+
+      span {
+        color: $text-secondary;
+        font-weight: 600;
+        padding: 0 30px;
+        font-size: 14px;
+        text-transform: uppercase;
+      }
+    }
+  }
+}

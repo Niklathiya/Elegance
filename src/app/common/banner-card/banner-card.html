@@ -1,21 +1,14 @@
 <div class="banner-card">
   <div class="image-box">
-    <img src="/assets/001-p1.avif" alt="Banner Image" />
-    <div class="product-tag">SALE</div>
+    <img [src]="mainImg" alt="Banner Image" class="main-img" />
+    <img [src]="hoverImg" alt="Banner Hover Image" class="hover-img" />
+    <div class="product-tag" *ngIf="tag">{{ tag }}</div>
   </div>
   <div class="image-content">
     <div>
-      <h3>Product Title</h3>
-      <p >Price <span>Discount</span></p>
+      <h3>{{ title }}</h3>
+      <p>{{ price }} <span>{{ discount }}</span></p>
     </div>
-    <button class="custom-large-button .custom-large-button-light">
-      Add to Cart
-    </button>
+    <app-custom-button variant="transparent">Add to Cart</app-custom-button>
   </div>
 </div>
-<!-- @for (product of products; track product) {
-  <div class="image-box">
-    <p>{{product.title}}</p>
-    <img [src]="product.thumbnailImages[0]" alt="Banner Image" />
-  </div>
-} -->

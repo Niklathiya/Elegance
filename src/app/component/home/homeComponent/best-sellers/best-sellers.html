@@ -1,0 +1,63 @@
+<section class="best-sellers-container">
+  <div class="header-container">
+    <h2>BEST SELLERS</h2>
+    <app-custom-button variant="light">View All</app-custom-button>
+  </div>
+
+  <div>
+    <div class="product-grid">
+      <div class="product-card">
+        <div class="product-image">
+          <img src="/assets/001-t1.avif" alt="Sustainable Strider" class="main-img" />
+          <img src="/assets/001-t2.avif" alt="Sustainable Strider" class="hover-img" />
+          <div class="badge">BEST SELLER</div>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">SUSTAINABLE STRIDER</h3>
+          <p class="product-price">${{ sustainableStriderPrice }}</p>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image">
+          <img src="/assets/002-t1.avif" alt="Sustainable Strider" />
+          <div class="badge sale">SALE</div>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">DISTANCE ELITE</h3>
+          <p class="product-price">
+            ${{ distanceElitePrice }}
+            <span class="original-price"
+              >${{ distanceEliteOriginalPrice }}</span
+            >
+          </p>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image">
+          <img src="/assets/003-t1.avif" alt="Sustainable Strider" />
+          <div class="badge best-seller">BEST SELLER</div>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">SPRINT CHAMP</h3>
+          <p class="product-price">${{ sprintChampPrice }}</p>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image">
+          <img src="/assets/004-t1.avif" alt="Sustainable Strider" />
+          <div class="badge sale">SALE</div>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">JUNIOR SPORT</h3>
+          <p class="product-price">
+            ${{ juniorSportPrice }}
+            <span class="original-price">${{ juniorSportOriginalPrice }}</span>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

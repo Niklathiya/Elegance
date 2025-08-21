@@ -1,0 +1,49 @@
+@import "./../../../styles.scss" ;
+
+.custom-button {
+  font-size: 12px;
+  border: 1px solid $secondary-bg;
+  height: 32px;
+  border-radius: 16px;
+  font-weight: 600;
+  padding: 0px 30px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+
+  &:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+}
+
+.custom-button-light {
+  background-color: $primary-bg;
+  color: $text-dark;
+
+  &:hover {
+    background-color: $secondary-bg;
+    color: $text-secondary;
+  }
+}
+
+.custom-button-dark {
+  background-color: $secondary-bg;
+  color: $text-secondary;
+
+  &:hover {
+    background-color: $primary-bg;
+    color: $text-dark;
+  }
+}
+
+.custom-button-transparent {
+  background-color: transparent;
+  border: 1px solid $secondary-bg;
+  color: $text-dark;
+
+  &:hover {
+    background-color: $secondary-bg;
+    color: $text-secondary;
+  }
+}

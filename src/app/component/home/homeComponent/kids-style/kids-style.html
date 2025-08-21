@@ -1,0 +1,33 @@
+<section class="kids-banner">
+  <div class="banner-content">
+    <div>
+      <h2 class="banner-heading">
+        20% Off <br />
+        Kids Styles
+      </h2>
+      <h2>Exclusive, one time offer</h2>
+      <app-custom-button variant="dark">Shop Now</app-custom-button>
+    </div>
+
+    <div class="banner-card">
+      <app-banner-card
+        mainImg="/assets/002-p1.avif"
+        hoverImg="/assets/002-p2.avif"
+        title="Product Two"
+        price="$200"
+        discount="$150"
+        tag="NEW"
+      ></app-banner-card>
+    </div>
+
+    <div class="marquee-container">
+      <div class="marquee-content">
+        @for(item of marqueeTexts; track item) {
+        <span>{{item}}</span>
+        } @for(item of marqueeTexts; track item) {
+        <span>{{item}}</span>
+        }
+      </div>
+    </div>
+  </div>
+</section>

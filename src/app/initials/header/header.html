@@ -2,28 +2,27 @@
   <div class="marquee-container">
     <div class="marquee-content">
       @for(item of marqueeTexts; track item) {
-        <span>{{item}}</span>
-      }
-      @for(item of marqueeTexts; track item) {
-        <span>{{item}}</span>
+      <span>{{item}}</span>
+      } @for(item of marqueeTexts; track item) {
+      <span>{{item}}</span>
       }
     </div>
   </div>
 
   <header>
     <a routerLink="/">
-        <img src="/logo.svg" alt="logo" />
+      <img src="/logo.svg" alt="logo" />
     </a>
     <div class="header-content">
-        <div class="header-icon-container">
-          <img src="/search-icon.svg" alt="search" />
-          <img src="/favourite-icon.svg" alt="favourite" />
-          <img src="/cart-icon.svg" alt="cart" />
-        </div>
-        <div class="header-button-container">
-            <button class="custom-small-button custom-small-button-light">Log in</button>
-            <button class="custom-small-button custom-small-button-light">Menu</button>
-        </div>
+      <div class="header-icon-container">
+        <img src="/search-icon.svg" alt="search" />
+        <img src="/favourite-icon.svg" alt="favourite" />
+        <img src="/cart-icon.svg" alt="cart" />
+      </div>
+      <div class="header-button-container">
+        <app-custom-button variant="light">Log in</app-custom-button>
+        <app-custom-button variant="light">Menu</app-custom-button>
+      </div>
     </div>
   </header>
 </section>
